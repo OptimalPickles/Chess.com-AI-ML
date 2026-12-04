@@ -12,13 +12,18 @@ header = {"User-Agent": "titled-tuesday-outcome-model Chess.com username: VinnyE
 
 
 def download(url):
-    response = requests.get(url, headers= header)
+    for attempt in range(3):
+        response = requests.get(url, headers=header)
+        time.sleep(0.25)
 
-    if response.status_code == 200:
-        return response.json()
+        if response.status_code == 200:
+            return response.json()
 
-    return None
-
+        if response.status_code == 429 or response.status_code >= 500:
+            time.sleep(2)
+        else:
+            return None
+        
 def download_or_load(url, file_path):
     if os.path.exists(file_path):
         with open(file_path) as f:
