@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "quick": {
+      "seed_players": ["hikaru", "magnuscarlsen"],
+      "months": [ "february"],
+      "year": "2026"
+    }
+  }
+}
