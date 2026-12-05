@@ -110,7 +110,7 @@ Gradient boosting: all features    0.8055 0.4711    0.6688
 - **Ratings drive almost all predictive power:** `rating_diff` alone drops log loss from 0.937 to 0.815. Adding all remaining features trims another ~0.01, with Gradient Boosting achieving the best overall score (0.806).
 - **Tournament score adds no standalone signal:** `score_diff` alone performs identically to the class-frequency baseline. Because Swiss pairings match players on identical scores, `score_diff` is almost always 0.
 - **Log loss is the primary metric:** Every rating-based model achieves roughly 67% accuracy because they all favor the higher-rated player. Log loss scores the predicted probabilities, making it the right metric for separating model quality.
-- **Draws are captured probabilistically:** Draws are only 8.3% of games and never the single most likely outcome, so they are reflected in the predicted probabilities rather than in hard predictions.
+- **Draws are captured probabilistically:** Draws are only 8.3% of games and almost never the single most likely outcome, so they are reflected in the predicted probabilities rather than in hard predictions.
 - **First-move advantage:** Fitting the Elo baseline puts White's first-move advantage at roughly 20 rating points.
 - **Sanity check:** The class-frequency baseline accuracy (0.4779) matches the test set's White win rate, as expected when always predicting the majority class.
 - **Overall assessment:** The model delivers a modest, real improvement over raw Elo, though top-level blitz outcomes remain heavily governed by rating gaps and natural variance.
