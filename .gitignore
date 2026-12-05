@@ -1,4 +1,5 @@
-data/
+data/*
+!data/processed/
 __pycache__/
 *.py[cod]
 .venv/

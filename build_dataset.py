@@ -125,6 +125,7 @@ def build_rows(tournament_id):
 
         row = {
             "tournament_id": tournament_id,
+            "start_time": start_time,
             "round": game["round"],
             "white": white,
             "black": black,

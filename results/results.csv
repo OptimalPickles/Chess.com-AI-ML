@@ -1,0 +1,8 @@
+model,log_loss,brier,accuracy
+Gradient boosting: all features,0.8055,0.4711,0.6688
+Logistic: all features,0.8128,0.4729,0.6685
+Logistic: rating_diff only,0.8154,0.4734,0.6682
+Baseline: Elo + white bonus,0.8417,0.4823,0.6685
+Baseline: Elo,0.8441,0.4832,0.6697
+Baseline: class frequencies,0.9369,0.5787,0.4779
+Logistic: score_diff only,0.9369,0.5787,0.4846
