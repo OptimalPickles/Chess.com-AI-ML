@@ -1,9 +1,26 @@
 {
   "profiles": {
     "quick": {
-      "seed_players": ["hikaru", "magnuscarlsen"],
-      "months": [ "february"],
-      "year": "2026"
+      "tournament_ids": [
+        "titled-tuesday-blitz-february-10-2026-6221327",
+        "titled-tuesday-blitz-march-10-2026-6277141"
+      ]
+    },
+    "full": {
+      "tournament_ids": [
+        "titled-tuesday-blitz-january-06-2026-6140433",
+        "titled-tuesday-blitz-january-13-2026-6151065",
+        "titled-tuesday-blitz-january-20-2026-6160609",
+        "titled-tuesday-blitz-january-27-2026-6170439",
+        "titled-tuesday-blitz-february-03-2026-6190821",
+        "titled-tuesday-blitz-february-10-2026-6221327",
+        "titled-tuesday-blitz-february-17-2026-6221393",
+        "titled-tuesday-blitz-february-24-2026-6256793",
+        "titled-tuesday-blitz-march-03-2026-6262447",
+        "titled-tuesday-blitz-march-10-2026-6277141",
+        "titled-tuesday-blitz-march-17-2026-6282783",
+        "titled-tuesday-blitz-march-31-2026-6322539"
+      ]
     }
   }
 }
